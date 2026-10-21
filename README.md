@@ -10,7 +10,6 @@
 
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| [mes-downtime-agent](https://github.com/LcsCho/mes-downtime-agent) | MES 비가동 이력 · 설비 매뉴얼을 근거로 원인을 분석하는 Agent (가상 데이터) | Python, LangGraph, Claude API |
 | [Project-MVC-Spring-Framework](https://github.com/LcsCho/Project-MVC-Spring-Framework) | 영화 추천 · 커뮤니티 서비스 (5인, 조장) | Spring Boot, MyBatis, Oracle |
 | [Project-Homerunball-Spring-Framework](https://github.com/LcsCho/Project-Homerunball-Spring-Framework) | 야구 경기 일정 · 예매 서비스 (5인) | Spring Boot, JdbcTemplate, Oracle |
 

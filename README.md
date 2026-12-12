@@ -24,7 +24,7 @@
 
 <img src="https://img.shields.io/badge/Java-007396?style=plastic&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=plastic&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=plastic&logo=vuedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Tibero-555555?style=plastic"/> <img src="https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=plastic&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/KEPServer-555555?style=plastic"/>
 
-**Tools / Environment**
+**도구 / 환경**
 
 <img src="https://img.shields.io/badge/SVN-809CC9?style=plastic&logo=subversion&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=plastic&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/Windows-0078D6?style=plastic&logo=windows&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=plastic&logo=linux&logoColor=black"/>
 

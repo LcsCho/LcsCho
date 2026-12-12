@@ -23,5 +23,4 @@
 ## 🔗 Links
 
 <a href="https://www.linkedin.com/in/jun-hee-cho-8081b4264/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic&logo=linkedin&logoColor=white"/></a>
-<a href="https://junheecho.notion.site/1b04402bd02b438dbbb9a319fba9a7ec" target="_blank"><img src="https://img.shields.io/badge/Notion-000000?style=plastic&logo=notion&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/chojunhee98@gmail.com-EA4335?style=plastic&logo=gmail&logoColor=white"/>

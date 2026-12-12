@@ -1,9 +1,10 @@
-# 조준희 (Jun-hee Cho)
+## 조준희 (Jun-hee Cho)
 
 **MES / Backend Developer** · 대한에프에이시스템(주) 개발본부 (2024.03 ~ 재직 중)
 
-- 자동차 부품 공장 MES 프로젝트 11건 수행 — C#(.NET) · GMES, Java(Spring Boot) 기반 신규 라인 구축과 자동화 개선
-- 1인 단독으로 7개 프로젝트의 요구사항 분석부터 설계 · 개발 · 테스트 · 배포까지 수행
+- 자동차 부품 공장(에어백·램프·감속기 등) 제조 현장 MES 개발 프로젝트 14건 수행, 그중 10건을 PM 겸 개발자로 1인 단독 수행 (견적·설계부터 개발·현장 적용·완료보고까지)
+- C#(.NET WinForms) · MS-SQL 저장 프로시저 기반 실적 처리·기준정보 개발, MES↔PLC 설비 연동 설계
+- Java(Spring Boot) · Vue.js 웹 개발 경험
 - 관심 분야: 제조 현장 데이터를 다루는 백엔드, LLM 기반 Agentic AI
 
 ## 📂 Projects
@@ -21,7 +22,6 @@
 
 ## 🔗 Links
 
-<a href="https://velog.io/@chocaprio" target="_blank"><img src="https://img.shields.io/badge/velog-20C997?style=plastic&logo=velog&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/jun-hee-cho-8081b4264/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic&logo=linkedin&logoColor=white"/></a>
 <a href="https://junheecho.notion.site/1b04402bd02b438dbbb9a319fba9a7ec" target="_blank"><img src="https://img.shields.io/badge/Notion-000000?style=plastic&logo=notion&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/chojunhee98@gmail.com-EA4335?style=plastic&logo=gmail&logoColor=white"/>
